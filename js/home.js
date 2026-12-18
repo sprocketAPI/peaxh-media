@@ -3,7 +3,7 @@
 class Component extends DCLogic {
   constructor(...args) {
     super(...args);
-    this.dur = [8.0, 5.48, 9.52, 4.92, 10.52, 6.68, 9.36, 5.68, 6.24, 6.4, 4.0];
+    this.dur = [8.0, 5.48, 9.52, 4.92, 10.52, 6.68, 9.36, 6.52, 6.24, 6.4, 4.0];
     const n = this.dur.length;
     this.cur = 0; this.prevIdx = -1; this.flip = false; this.held = false; this.vis = true;
     this.state = { i: 0, prev: -1, flip: false, held: false, vis: true };
